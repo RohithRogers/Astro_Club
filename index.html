@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroClubAU | Explore the Infinite</title>
+    <meta name="description"
+        content="Discover the wonders of our solar system and beyond with AstroClub. From planetary exploration to deep space observation.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="star-canvas"></canvas>
+
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo text-gradient">Astro<span style="color: white;">Club</span> AU</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Join Us</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Get
+                Started</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container" style="display: flex; align-items: center; min-height: 90vh;">
+            <div class="hero-content" style="max-width: 600px;">
+                <h1 class="reveal reveal-left">Explore the <br><span class="text-gradient">Infinite</span></h1>
+                <p class="reveal reveal-left delay-1"
+                    style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem;">
+                    Join a community of stargazers, dreamers, and scientists. Unveil the secrets of the cosmos from your
+                    own backyard.
+                </p>
+                <div class="reveal" style="display: flex; gap: 1rem;">
+                    <a href="#activities" class="btn btn-primary">Start Exploring</a>
+                    <a href="#gallery" class="btn" style="border: 1px solid var(--glass-border);">View Gallery</a>
+                </div>
+            </div>
+            <div class="hero-visual floating"
+                style="flex: 1; display: flex; justify-content: center; position: relative;">
+                <div class="glass"
+                    style="width: 400px; height: 400px; padding: 20px; position: relative; overflow: hidden;">
+                    <img src="assets/hero.png" alt="Nebula"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 20px; background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                        <style>
+                            @keyframes float {
+
+                                0%,
+                                100% {
+                                    transform: translateY(0);
+                                }
+
+                                50% {
+                                    transform: translateY(-20px);
+                                }
+                            }
+
+                            .floating {
+                                animation: float 6s ease-in-out infinite;
+                            }
+                        </style>
+                        <small style="text-transform: uppercase; letter-spacing: 2px;">Featured Discovery</small>
+                        <h3 style="margin: 0;">Nebula X-92</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" style="background: hsla(240, 15%, 8%, 0.3);">
+        <div class="container">
+            <h2 class="reveal reveal-up">Space <span class="text-gradient">News</span></h2>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="glass reveal reveal-up delay-1"
+                    style="padding: 2rem; border-bottom: 4px solid var(--primary);">
+                    <small style="color: var(--primary); text-transform: uppercase; font-weight: 700;">Latest
+                        Discovery</small>
+                    <h3 style="margin: 1rem 0;">JWST Unveils Carbon on Europa</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">New data from the
+                        James Webb Space Telescope confirms the presence of carbon dioxide on Jupiter's icy moon,
+                        Europa, hinting at potential life-supporting conditions.</p>
+                    <a href="#"
+                        style="color: var(--primary); text-decoration: none; font-weight: 600; font-size: 0.8rem;">Read
+                        More &rarr;</a>
+                </div>
+                <div class="glass reveal reveal-up delay-2"
+                    style="padding: 2rem; border-bottom: 4px solid var(--secondary);">
+                    <small style="color: var(--secondary); text-transform: uppercase; font-weight: 700;">Mission
+                        Status</small>
+                    <h3 style="margin: 1rem 0;">Artemis II: Crew Training Underway</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">NASA's Artemis II
+                        astronauts have begun intensive training for their upcoming lunar flyby, marking humanity's
+                        return to the Moon's vicinity in over 50 years.</p>
+                    <a href="#"
+                        style="color: var(--secondary); text-decoration: none; font-weight: 600; font-size: 0.8rem;">Read
+                        More &rarr;</a>
+                </div>
+                <div class="glass reveal reveal-up delay-3"
+                    style="padding: 2rem; border-bottom: 4px solid var(--accent);">
+                    <small style="color: var(--accent); text-transform: uppercase; font-weight: 700;">Deep Space</small>
+                    <h3 style="margin: 1rem 0;">New Habitable Exoplanet</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Astronomers have
+                        discovered a "Super-Earth" orbiting within the habitable zone of a red dwarf star just 137
+                        light-years away.</p>
+                    <a href="#"
+                        style="color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.8rem;">Read
+                        More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <div class="container">
+            <h2 class="reveal reveal-up">Club <span class="text-gradient">Activities</span></h2>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="glass reveal reveal-left delay-1" style="padding: 2.5rem;">
+                    <i class="fas fa-binoculars"
+                        style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Stargazing</h3>
+                    <p style="color: var(--text-muted);">Weekly meetups at the highest peaks to observe deep-sky objects
+                        and planets.</p>
+                </div>
+                <div class="glass reveal reveal-up delay-2" style="padding: 2.5rem;">
+                    <i class="fas fa-camera-retro"
+                        style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Astrophotography</h3>
+                    <p style="color: var(--text-muted);">Learn how to capture the beauty of the Milky Way and distant
+                        galaxies with your camera.</p>
+                </div>
+                <div class="glass reveal reveal-right delay-3" style="padding: 2.5rem;">
+                    <i class="fas fa-satellite-dish"
+                        style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                    <h3>Projects</h3>
+                    <p style="color: var(--text-muted);">Contribute to citizen science projects and stay updated with
+                        NASA & SpaceX news.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" style="background: hsla(240, 15%, 6%, 0.5);">
+        <div class="container">
+            <h2 class="reveal">The <span class="text-gradient">Gallery</span></h2>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 3rem;">
+                <!-- New Assets -->
+                <div class="glass reveal" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/earth.jpg" alt="Earth"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--primary);">The Blue Marble
+                        </h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Our shared home in the vast cosmic
+                            ocean, seen from high orbit.</p>
+                    </div>
+                </div>
+                <div class="glass reveal" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/saturn.jpg" alt="Saturn"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--secondary);">Ringed Majesty
+                        </h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">A gas giant with its iconic icy rings
+                            shimmering in the sunlight.</p>
+                    </div>
+                </div>
+                <div class="glass reveal" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="assets/black_hole.jpg" alt="Black Hole"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--accent);">Event Horizon</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">The ultimate mystery of gravity at the
+                            center of distant galaxies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" id="contact">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="reveal">Upcoming <span class="text-gradient">Events</span></h2>
+            <div style="margin-top: 3rem; border-left: 2px solid var(--glass-border); padding-left: 2rem;">
+                <div class="reveal" style="margin-bottom: 3rem; position: relative;">
+                    <div
+                        style="position: absolute; left: -2.7rem; top: 0.5rem; width: 1rem; height: 1rem; background: var(--primary); border-radius: 50%; box-shadow: 0 0 15px var(--primary);">
+                    </div>
+                    <span style="color: var(--primary); font-weight: 600;">JUNE 15, 2026</span>
+                    <h3>Total Solar Eclipse Meetup</h3>
+                    <p style="color: var(--text-muted);">Join us in the high desert for an unforgettable viewing
+                        experience of the total solar eclipse.</p>
+                </div>
+                <div class="reveal" style="margin-bottom: 3rem; position: relative;">
+                    <div
+                        style="position: absolute; left: -2.7rem; top: 0.5rem; width: 1rem; height: 1rem; background: var(--secondary); border-radius: 50%;">
+                    </div>
+                    <span style="color: var(--secondary); font-weight: 600;">JULY 04, 2026</span>
+                    <h3>Astrophotography Workshop</h3>
+                    <p style="color: var(--text-muted);">A deep dive into post-processing and long-exposure techniques
+                        for star trails.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 0; border-top: 1px solid var(--glass-border);" id="contact">
+        <div class="container" style="text-align: center;">
+            <a href="#" class="logo text-gradient" style="font-size: 2rem;">AstroClubAU</a>
+            <div style="display: flex; justify-content: center; gap: 2rem; margin: 2rem 0;">
+                <a href="#" style="color: var(--text-main); font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="color: var(--text-main); font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-main); font-size: 1.5rem;"><i class="fab fa-discord"></i></a>
+            </div>
+            <p style="color: var(--text-muted);">&copy; 2026 AstroClub AU. All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
